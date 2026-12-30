@@ -1,0 +1,8 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"Comparable question/base",,,NOT_RUN,
+T2,"rates 0–100",,,NOT_RUN,
+T3,"suppressed estimates null",,,NOT_RUN,
+T4,"no averaging weighted groups",,,NOT_RUN,
+T5,"five source cells checked",,,NOT_RUN,
+T6,"uncertainty shown",,,NOT_RUN,
+T7,"no claiming statistically significant differences from visual rank.",,,NOT_RUN,

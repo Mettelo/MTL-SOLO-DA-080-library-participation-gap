@@ -1,0 +1,11 @@
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.key
+.DS_Store
+~$*
