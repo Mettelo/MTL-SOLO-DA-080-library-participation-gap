@@ -1,5 +1,8 @@
 # Data acquisition and preparation
 
+**Start with [Download and access guide](DOWNLOAD_GUIDE.md).** It contains direct/alternative source links and the data readiness gate.
+
+
 **Official dataset:** [DCMS Community and Engagement Survey 2025/26 – libraries](https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-libraries)
 
 Download 'Community and Engagement Survey 2025/26 - Libraries: Data Tables' ODS (180 KB); read accompanying report and technical documentation, especially weights, confidence intervals and suppression.

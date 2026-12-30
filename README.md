@@ -14,6 +14,13 @@ This is a simulated professional engagement using public data, not a real client
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [Libraries data tables ODS (180 KB)](https://assets.publishing.service.gov.uk/media/6a705344862aaf18d9c62b27/community_and_engagement_2025_26_libraries_data_tables.ods)
+- [Official release and report](https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-libraries)
+
+
+
 **Official dataset:** [DCMS Community and Engagement Survey 2025/26 – libraries](https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-libraries)
 
 Download 'Community and Engagement Survey 2025/26 - Libraries: Data Tables' ODS (180 KB); read accompanying report and technical documentation, especially weights, confidence intervals and suppression.
